@@ -236,4 +236,4 @@ streamlit run app/dashboard.py
 ---
 
 ## 🔬 5. Academic & Research Disclaimer
-> **Disclaimer**: This software is an academic engineering simulation created for research, benchmarking, and demonstration of multi-objective combinatorial optimization and quantum algorithms applied to spaceflight dynamics. It is not certified for operational flight guidance, navigation, or real-world mission critical control.
+> **Disclaimer**: This software is an academic engineering simulation created for research, benchmarking, and demonstration of multi-objective combinatorial optimization and quantum algorithms applied to spaceflight dynamics. It is not certified for operational flight guidance, navigation, or real-world mission critical control..
